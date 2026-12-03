@@ -1,8 +1,8 @@
 {
   "site_url": "https://merce-pelca.github.io/",
   "search_type": "web",
-  "start_date": "2025-07-30",
-  "end_date": "2026-11-29",
+  "start_date": "2025-07-31",
+  "end_date": "2026-11-30",
   "timezone": "PT",
   "dimensions": {
     "daily": [
@@ -3036,22 +3036,29 @@
         "impressions": 15,
         "ctr_pct": 0.0,
         "position": 2.6
+      },
+      {
+        "date": "2026-11-30",
+        "clicks": 1,
+        "impressions": 18,
+        "ctr_pct": 5.5556,
+        "position": 9.611
       }
     ],
     "queries": [
       {
         "query": "pelca",
-        "clicks": 151,
-        "impressions": 2147,
-        "ctr_pct": 7.0331,
-        "position": 3.969
+        "clicks": 152,
+        "impressions": 2159,
+        "ctr_pct": 7.0403,
+        "position": 3.959
       },
       {
         "query": "pelc",
         "clicks": 0,
-        "impressions": 30,
+        "impressions": 32,
         "ctr_pct": 0.0,
-        "position": 45.667
+        "position": 46.281
       },
       {
         "query": "pel ca",
@@ -3106,31 +3113,31 @@
     "countries": [
       {
         "country": "fra",
-        "clicks": 190,
-        "impressions": 575,
-        "ctr_pct": 33.0435,
-        "position": 2.823
+        "clicks": 191,
+        "impressions": 576,
+        "ctr_pct": 33.1597,
+        "position": 2.819
       },
       {
         "country": "esp",
         "clicks": 18,
-        "impressions": 197,
-        "ctr_pct": 9.1371,
-        "position": 3.675
+        "impressions": 199,
+        "ctr_pct": 9.0452,
+        "position": 3.658
       },
       {
         "country": "jpn",
         "clicks": 13,
-        "impressions": 85,
-        "ctr_pct": 15.2941,
-        "position": 2.871
+        "impressions": 86,
+        "ctr_pct": 15.1163,
+        "position": 2.86
       },
       {
         "country": "gbr",
         "clicks": 8,
-        "impressions": 70,
-        "ctr_pct": 11.4286,
-        "position": 2.686
+        "impressions": 71,
+        "ctr_pct": 11.2676,
+        "position": 2.662
       },
       {
         "country": "deu",
@@ -3156,16 +3163,16 @@
       {
         "country": "usa",
         "clicks": 2,
-        "impressions": 311,
-        "ctr_pct": 0.6431,
-        "position": 4.833
+        "impressions": 314,
+        "ctr_pct": 0.6369,
+        "position": 4.828
       },
       {
         "country": "mex",
         "clicks": 1,
-        "impressions": 119,
-        "ctr_pct": 0.8403,
-        "position": 3.261
+        "impressions": 121,
+        "ctr_pct": 0.8264,
+        "position": 3.231
       },
       {
         "country": "bel",
@@ -3240,9 +3247,9 @@
       {
         "country": "bra",
         "clicks": 0,
-        "impressions": 226,
+        "impressions": 229,
         "ctr_pct": 0.0,
-        "position": 8.195
+        "position": 8.144
       },
       {
         "country": "ita",
@@ -3254,9 +3261,9 @@
       {
         "country": "moz",
         "clicks": 0,
-        "impressions": 89,
+        "impressions": 90,
         "ctr_pct": 0.0,
-        "position": 3.191
+        "position": 3.167
       },
       {
         "country": "arg",
@@ -3282,16 +3289,16 @@
       {
         "country": "ind",
         "clicks": 0,
-        "impressions": 37,
+        "impressions": 38,
         "ctr_pct": 0.0,
-        "position": 5.757
+        "position": 5.632
       },
       {
         "country": "grc",
         "clicks": 0,
-        "impressions": 35,
+        "impressions": 37,
         "ctr_pct": 0.0,
-        "position": 35.743
+        "position": 36.811
       },
       {
         "country": "slv",
@@ -3819,6 +3826,13 @@
         "position": 4.0
       },
       {
+        "country": "mdg",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 23.0
+      },
+      {
         "country": "mmr",
         "clicks": 0,
         "impressions": 1,
@@ -3871,10 +3885,10 @@
     "pages": [
       {
         "page": "https://merce-pelca.github.io/",
-        "clicks": 256,
-        "impressions": 2867,
-        "ctr_pct": 8.9292,
-        "position": 4.543
+        "clicks": 257,
+        "impressions": 2885,
+        "ctr_pct": 8.9081,
+        "position": 4.575
       },
       {
         "page": "https://merce-pelca.github.io/mooc.html",
@@ -3901,17 +3915,17 @@
     "devices": [
       {
         "device": "DESKTOP",
-        "clicks": 232,
-        "impressions": 1503,
-        "ctr_pct": 15.4358,
-        "position": 4.098
+        "clicks": 233,
+        "impressions": 1516,
+        "ctr_pct": 15.3694,
+        "position": 4.11
       },
       {
         "device": "MOBILE",
         "clicks": 24,
-        "impressions": 1333,
-        "ctr_pct": 1.8005,
-        "position": 5.011
+        "impressions": 1338,
+        "ctr_pct": 1.7937,
+        "position": 5.068
       },
       {
         "device": "TABLET",
