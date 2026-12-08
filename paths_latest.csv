@@ -1,11 +1,11 @@
 captured_on,window_days,path,title,views,unique_visitors
-2026-12-03,14,/merce-fra/PELCA,Overview,77,35
-2026-12-03,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0,/tree/Release_PELCA_v2.0,10,3
-2026-12-03,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0/app,/tree/Release_PELCA_v2.0/app,10,3
-2026-12-03,14,/merce-fra/PELCA/blob/Release_PELCA_v2.0/PELCA datasets/PowerModuleAndCapacitor/PELCA_v2.0.0_PowerModuleAndCapacitor.xlsm,/blob/Release_PELCA_v2.0/PELCA datasets/PowerModuleAndCapacitor/PELCA_v2.0.0_PowerModuleAndCapacitor.xlsm,9,6
-2026-12-03,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0/PELCA datasets,/tree/Release_PELCA_v2.0/PELCA datasets,6,5
-2026-12-03,14,/merce-fra/PELCA/blob/Release_PELCA_v2.0/Plugins/PELCA_ManufacturingEvaluator/PELCAManufacturingEvaluator_Instructions.md,/blob/Release_PELCA_v2.0/Plugins/PELCA_ManufacturingEvaluator/PELCAManufacturingEvaluator_Instructions.md,6,4
-2026-12-03,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0/Plugins,/tree/Release_PELCA_v2.0/Plugins,6,4
-2026-12-03,14,/merce-fra/PELCA/blob/Release_PELCA_v2.0/app/core/simulation.py,/blob/Release_PELCA_v2.0/app/core/simulation.py,6,2
-2026-12-03,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0/app/core,/tree/Release_PELCA_v2.0/app/core,6,2
-2026-12-03,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0/documentations,/tree/Release_PELCA_v2.0/documentations,5,3
+2026-12-08,14,/merce-fra/PELCA,Overview,79,36
+2026-12-08,14,/merce-fra/PELCA/blob/Release_PELCA_v2.0/PELCA datasets/PowerModuleAndCapacitor/PELCA_v2.0.0_PowerModuleAndCapacitor.xlsm,/blob/Release_PELCA_v2.0/PELCA datasets/PowerModuleAndCapacitor/PELCA_v2.0.0_PowerModuleAndCapacitor.xlsm,9,6
+2026-12-08,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0/app,/tree/Release_PELCA_v2.0/app,9,3
+2026-12-08,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0,/tree/Release_PELCA_v2.0,7,2
+2026-12-08,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0/Plugins,/tree/Release_PELCA_v2.0/Plugins,6,4
+2026-12-08,14,/merce-fra/PELCA/blob/Release_PELCA_v2.0/Plugins/PELCA_ManufacturingEvaluator/PELCAManufacturingEvaluator_Instructions.md,/blob/Release_PELCA_v2.0/Plugins/PELCA_ManufacturingEvaluator/PELCAManufacturingEvaluator_Instructions.md,6,3
+2026-12-08,14,/merce-fra/PELCA/blob/Release_PELCA_v1.4/Input example/ExampleOverview.md,/blob/Release_PELCA_v1.4/Input example/ExampleOverview.md,5,5
+2026-12-08,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0/PELCA datasets,/tree/Release_PELCA_v2.0/PELCA datasets,5,4
+2026-12-08,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0/documentations,/tree/Release_PELCA_v2.0/documentations,5,3
+2026-12-08,14,/merce-fra/PELCA/blob/Release_PELCA_v2.0/app/core/simulation.py,/blob/Release_PELCA_v2.0/app/core/simulation.py,5,2
