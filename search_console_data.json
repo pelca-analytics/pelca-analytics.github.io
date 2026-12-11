@@ -1,8 +1,8 @@
 {
   "site_url": "https://merce-pelca.github.io/",
   "search_type": "web",
-  "start_date": "2025-08-08",
-  "end_date": "2026-12-07",
+  "start_date": "2025-08-09",
+  "end_date": "2026-12-08",
   "timezone": "PT",
   "dimensions": {
     "daily": [
@@ -3092,15 +3092,22 @@
         "impressions": 20,
         "ctr_pct": 0.0,
         "position": 4.1
+      },
+      {
+        "date": "2026-12-08",
+        "clicks": 3,
+        "impressions": 17,
+        "ctr_pct": 17.6471,
+        "position": 7.118
       }
     ],
     "queries": [
       {
         "query": "pelca",
-        "clicks": 161,
-        "impressions": 2252,
-        "ctr_pct": 7.1492,
-        "position": 3.925
+        "clicks": 164,
+        "impressions": 2263,
+        "ctr_pct": 7.247,
+        "position": 3.92
       },
       {
         "query": "pelc",
@@ -3162,24 +3169,24 @@
     "countries": [
       {
         "country": "fra",
-        "clicks": 201,
-        "impressions": 605,
-        "ctr_pct": 33.2231,
-        "position": 2.818
+        "clicks": 204,
+        "impressions": 610,
+        "ctr_pct": 33.4426,
+        "position": 2.807
       },
       {
         "country": "esp",
         "clicks": 18,
-        "impressions": 203,
-        "ctr_pct": 8.867,
-        "position": 3.66
+        "impressions": 204,
+        "ctr_pct": 8.8235,
+        "position": 3.652
       },
       {
         "country": "jpn",
         "clicks": 13,
-        "impressions": 91,
-        "ctr_pct": 14.2857,
-        "position": 2.78
+        "impressions": 93,
+        "ctr_pct": 13.9785,
+        "position": 2.849
       },
       {
         "country": "gbr",
@@ -3219,9 +3226,9 @@
       {
         "country": "mex",
         "clicks": 1,
-        "impressions": 124,
-        "ctr_pct": 0.8065,
-        "position": 3.177
+        "impressions": 125,
+        "ctr_pct": 0.8,
+        "position": 3.16
       },
       {
         "country": "bel",
@@ -3296,9 +3303,9 @@
       {
         "country": "bra",
         "clicks": 0,
-        "impressions": 243,
+        "impressions": 246,
         "ctr_pct": 0.0,
-        "position": 8.128
+        "position": 8.118
       },
       {
         "country": "ita",
@@ -3338,9 +3345,9 @@
       {
         "country": "ind",
         "clicks": 0,
-        "impressions": 40,
+        "impressions": 41,
         "ctr_pct": 0.0,
-        "position": 5.625
+        "position": 7.22
       },
       {
         "country": "grc",
@@ -3483,6 +3490,13 @@
         "position": 5.6
       },
       {
+        "country": "gtm",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr_pct": 0.0,
+        "position": 3.5
+      },
+      {
         "country": "hun",
         "clicks": 0,
         "impressions": 10,
@@ -3495,13 +3509,6 @@
         "impressions": 9,
         "ctr_pct": 0.0,
         "position": 4.0
-      },
-      {
-        "country": "gtm",
-        "clicks": 0,
-        "impressions": 9,
-        "ctr_pct": 0.0,
-        "position": 3.778
       },
       {
         "country": "irn",
@@ -3672,6 +3679,13 @@
         "position": 18.0
       },
       {
+        "country": "nor",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr_pct": 0.0,
+        "position": 1.75
+      },
+      {
         "country": "nzl",
         "clicks": 0,
         "impressions": 4,
@@ -3714,18 +3728,18 @@
         "position": 3.667
       },
       {
+        "country": "cub",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr_pct": 0.0,
+        "position": 4.667
+      },
+      {
         "country": "lux",
         "clicks": 0,
         "impressions": 3,
         "ctr_pct": 0.0,
         "position": 3.667
-      },
-      {
-        "country": "nor",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 2.0
       },
       {
         "country": "srb",
@@ -3740,13 +3754,6 @@
         "impressions": 2,
         "ctr_pct": 0.0,
         "position": 1.5
-      },
-      {
-        "country": "cub",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 6.0
       },
       {
         "country": "isr",
@@ -3768,6 +3775,13 @@
         "impressions": 2,
         "ctr_pct": 0.0,
         "position": 2.5
+      },
+      {
+        "country": "kaz",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 3.0
       },
       {
         "country": "lby",
@@ -3861,13 +3875,6 @@
         "position": 6.0
       },
       {
-        "country": "kaz",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 4.0
-      },
-      {
         "country": "kwt",
         "clicks": 0,
         "impressions": 1,
@@ -3934,10 +3941,10 @@
     "pages": [
       {
         "page": "https://merce-pelca.github.io/",
-        "clicks": 268,
-        "impressions": 3000,
-        "ctr_pct": 8.9333,
-        "position": 4.547
+        "clicks": 271,
+        "impressions": 3017,
+        "ctr_pct": 8.9824,
+        "position": 4.561
       },
       {
         "page": "https://merce-pelca.github.io/mooc.html",
@@ -3964,17 +3971,17 @@
     "devices": [
       {
         "device": "DESKTOP",
-        "clicks": 243,
-        "impressions": 1570,
-        "ctr_pct": 15.4777,
-        "position": 4.055
+        "clicks": 246,
+        "impressions": 1582,
+        "ctr_pct": 15.5499,
+        "position": 4.046
       },
       {
         "device": "MOBILE",
         "clicks": 25,
-        "impressions": 1399,
-        "ctr_pct": 1.787,
-        "position": 5.066
+        "impressions": 1404,
+        "ctr_pct": 1.7806,
+        "position": 5.109
       },
       {
         "device": "TABLET",

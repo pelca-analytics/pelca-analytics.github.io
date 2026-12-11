@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:32:51Z",
+  "generated_at": "2026-12-11T12:51:15Z",
   "source": {
     "provider": "GitHub REST API",
     "repository": "merce-fra/PELCA",
@@ -9,51 +9,51 @@
   },
   "coverage": {
     "first_date": "2025-05-29",
-    "last_date": "2026-12-08",
-    "clones": 67.6,
-    "clones_uniques": 67.6,
+    "last_date": "2026-12-09",
+    "clones": 67.7,
+    "clones_uniques": 67.7,
     "views": 85.7,
     "views_uniques": 85.7
   },
   "summary": {
     "archived_totals": {
-      "clones": 623,
-      "clones_uniques": 510,
-      "views": 6975,
-      "views_uniques": 1845
+      "clones": 639,
+      "clones_uniques": 525,
+      "views": 6981,
+      "views_uniques": 1851
     },
     "last_30_days": {
       "days": 30,
       "views": {
-        "value": 553,
-        "previous": 471,
-        "change_pct": 17.4
+        "value": 525,
+        "previous": 503,
+        "change_pct": 4.4
       },
       "views_uniques": {
-        "value": 157,
-        "previous": 132,
-        "change_pct": 18.9
+        "value": 153,
+        "previous": 140,
+        "change_pct": 9.3
       },
       "clones": {
-        "value": 135,
-        "previous": 80,
-        "change_pct": 68.8
+        "value": 148,
+        "previous": 83,
+        "change_pct": 78.3
       },
       "clones_uniques": {
-        "value": 115,
-        "previous": 66,
-        "change_pct": 74.2
+        "value": 127,
+        "previous": 69,
+        "change_pct": 84.1
       }
     },
     "last_14_days": {
-      "clones": 107,
-      "clones_uniques": 91,
-      "views": 195,
-      "views_uniques": 71
+      "clones": 117,
+      "clones_uniques": 102,
+      "views": 182,
+      "views_uniques": 68
     },
     "repository": {
-      "captured_at": "2026-12-10T15:32:51Z",
-      "captured_on": "2026-12-10",
+      "captured_at": "2026-12-11T12:51:15Z",
+      "captured_on": "2026-12-11",
       "stars": 16,
       "forks": 5,
       "watchers": 2,
@@ -3985,35 +3985,49 @@
       "clones_uniques": 2,
       "views": 11,
       "views_uniques": 5
+    },
+    {
+      "date": "2026-12-09",
+      "clones": 16,
+      "clones_uniques": 15,
+      "views": 6,
+      "views_uniques": 6
     }
   ],
   "referrers_latest": [
     {
-      "captured_on": "2026-12-10",
+      "captured_on": "2026-12-11",
       "window_days": 14,
       "referrer": "github.com",
-      "views": 9,
-      "unique_visitors": 5
+      "views": 8,
+      "unique_visitors": 4
     },
     {
-      "captured_on": "2026-12-10",
+      "captured_on": "2026-12-11",
       "window_days": 14,
       "referrer": "Google",
       "views": 4,
       "unique_visitors": 3
+    },
+    {
+      "captured_on": "2026-12-11",
+      "window_days": 14,
+      "referrer": "Bing",
+      "views": 1,
+      "unique_visitors": 1
     }
   ],
   "paths_latest": [
     {
-      "captured_on": "2026-12-10",
+      "captured_on": "2026-12-11",
       "window_days": 14,
       "path": "/merce-fra/PELCA",
       "title": "Overview",
-      "views": 83,
-      "unique_visitors": 38
+      "views": 81,
+      "unique_visitors": 36
     },
     {
-      "captured_on": "2026-12-10",
+      "captured_on": "2026-12-11",
       "window_days": 14,
       "path": "/merce-fra/PELCA/tree/Release_PELCA_v2.0/app",
       "title": "/tree/Release_PELCA_v2.0/app",
@@ -4021,7 +4035,7 @@
       "unique_visitors": 3
     },
     {
-      "captured_on": "2026-12-10",
+      "captured_on": "2026-12-11",
       "window_days": 14,
       "path": "/merce-fra/PELCA/blob/Release_PELCA_v2.0/PELCA datasets/PowerModuleAndCapacitor/PELCA_v2.0.0_PowerModuleAndCapacitor.xlsm",
       "title": "/blob/Release_PELCA_v2.0/PELCA datasets/PowerModuleAndCapacitor/PELCA_v2.0.0_PowerModuleAndCapacitor.xlsm",
@@ -4029,7 +4043,7 @@
       "unique_visitors": 5
     },
     {
-      "captured_on": "2026-12-10",
+      "captured_on": "2026-12-11",
       "window_days": 14,
       "path": "/merce-fra/PELCA/tree/Release_PELCA_v2.0",
       "title": "/tree/Release_PELCA_v2.0",
@@ -4037,23 +4051,7 @@
       "unique_visitors": 2
     },
     {
-      "captured_on": "2026-12-10",
-      "window_days": 14,
-      "path": "/merce-fra/PELCA/blob/Release_PELCA_v2.0/Plugins/PELCA_ManufacturingEvaluator/PELCAManufacturingEvaluator_Instructions.md",
-      "title": "/blob/Release_PELCA_v2.0/Plugins/PELCA_ManufacturingEvaluator/PELCAManufacturingEvaluator_Instructions.md",
-      "views": 6,
-      "unique_visitors": 3
-    },
-    {
-      "captured_on": "2026-12-10",
-      "window_days": 14,
-      "path": "/merce-fra/PELCA/tree/Release_PELCA_v2.0/Plugins",
-      "title": "/tree/Release_PELCA_v2.0/Plugins",
-      "views": 5,
-      "unique_visitors": 4
-    },
-    {
-      "captured_on": "2026-12-10",
+      "captured_on": "2026-12-11",
       "window_days": 14,
       "path": "/merce-fra/PELCA/blob/Release_PELCA_v2.0/app/core/simulation.py",
       "title": "/blob/Release_PELCA_v2.0/app/core/simulation.py",
@@ -4061,7 +4059,7 @@
       "unique_visitors": 2
     },
     {
-      "captured_on": "2026-12-10",
+      "captured_on": "2026-12-11",
       "window_days": 14,
       "path": "/merce-fra/PELCA/tree/Release_PELCA_v2.0/app/core",
       "title": "/tree/Release_PELCA_v2.0/app/core",
@@ -4069,20 +4067,36 @@
       "unique_visitors": 2
     },
     {
-      "captured_on": "2026-12-10",
-      "window_days": 14,
-      "path": "/merce-fra/PELCA/blob/Release_PELCA_v1.4/Input example/ExampleOverview.md",
-      "title": "/blob/Release_PELCA_v1.4/Input example/ExampleOverview.md",
-      "views": 4,
-      "unique_visitors": 4
-    },
-    {
-      "captured_on": "2026-12-10",
+      "captured_on": "2026-12-11",
       "window_days": 14,
       "path": "/merce-fra/PELCA/blob/Release_PELCA_v2.0/PELCA datasets/E-Fuse/PELCA_v2.0.0_Efuse.xlsm",
       "title": "/blob/Release_PELCA_v2.0/PELCA datasets/E-Fuse/PELCA_v2.0.0_Efuse.xlsm",
       "views": 4,
       "unique_visitors": 4
+    },
+    {
+      "captured_on": "2026-12-11",
+      "window_days": 14,
+      "path": "/merce-fra/PELCA/tree/Release_PELCA_v2.0/PELCA datasets",
+      "title": "/tree/Release_PELCA_v2.0/PELCA datasets",
+      "views": 4,
+      "unique_visitors": 3
+    },
+    {
+      "captured_on": "2026-12-11",
+      "window_days": 14,
+      "path": "/merce-fra/PELCA/tree/Release_PELCA_v2.0/Plugins",
+      "title": "/tree/Release_PELCA_v2.0/Plugins",
+      "views": 4,
+      "unique_visitors": 3
+    },
+    {
+      "captured_on": "2026-12-11",
+      "window_days": 14,
+      "path": "/merce-fra/PELCA/tree/Release_PELCA_v2.0/documentations",
+      "title": "/tree/Release_PELCA_v2.0/documentations",
+      "views": 4,
+      "unique_visitors": 3
     }
   ],
   "release_assets": [
@@ -7261,15 +7275,22 @@
         "impressions": 20,
         "ctr_pct": 0.0,
         "position": 4.1
+      },
+      {
+        "date": "2026-12-08",
+        "clicks": 3,
+        "impressions": 17,
+        "ctr_pct": 17.6471,
+        "position": 7.118
       }
     ],
     "queries": [
       {
         "query": "pelca",
-        "clicks": 161,
-        "impressions": 2252,
-        "ctr_pct": 7.1492,
-        "position": 3.925
+        "clicks": 164,
+        "impressions": 2263,
+        "ctr_pct": 7.247,
+        "position": 3.92
       },
       {
         "query": "pelc",
@@ -7331,24 +7352,24 @@
     "countries": [
       {
         "country": "fra",
-        "clicks": 201,
-        "impressions": 605,
-        "ctr_pct": 33.2231,
-        "position": 2.818
+        "clicks": 204,
+        "impressions": 610,
+        "ctr_pct": 33.4426,
+        "position": 2.807
       },
       {
         "country": "esp",
         "clicks": 18,
-        "impressions": 203,
-        "ctr_pct": 8.867,
-        "position": 3.66
+        "impressions": 204,
+        "ctr_pct": 8.8235,
+        "position": 3.652
       },
       {
         "country": "jpn",
         "clicks": 13,
-        "impressions": 91,
-        "ctr_pct": 14.2857,
-        "position": 2.78
+        "impressions": 93,
+        "ctr_pct": 13.9785,
+        "position": 2.849
       },
       {
         "country": "gbr",
@@ -7388,9 +7409,9 @@
       {
         "country": "mex",
         "clicks": 1,
-        "impressions": 124,
-        "ctr_pct": 0.8065,
-        "position": 3.177
+        "impressions": 125,
+        "ctr_pct": 0.8,
+        "position": 3.16
       },
       {
         "country": "bel",
@@ -7465,9 +7486,9 @@
       {
         "country": "bra",
         "clicks": 0,
-        "impressions": 243,
+        "impressions": 246,
         "ctr_pct": 0.0,
-        "position": 8.128
+        "position": 8.118
       },
       {
         "country": "ita",
@@ -7507,9 +7528,9 @@
       {
         "country": "ind",
         "clicks": 0,
-        "impressions": 40,
+        "impressions": 41,
         "ctr_pct": 0.0,
-        "position": 5.625
+        "position": 7.22
       },
       {
         "country": "grc",
@@ -7652,6 +7673,13 @@
         "position": 5.6
       },
       {
+        "country": "gtm",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr_pct": 0.0,
+        "position": 3.5
+      },
+      {
         "country": "hun",
         "clicks": 0,
         "impressions": 10,
@@ -7664,13 +7692,6 @@
         "impressions": 9,
         "ctr_pct": 0.0,
         "position": 4.0
-      },
-      {
-        "country": "gtm",
-        "clicks": 0,
-        "impressions": 9,
-        "ctr_pct": 0.0,
-        "position": 3.778
       },
       {
         "country": "irn",
@@ -7841,6 +7862,13 @@
         "position": 18.0
       },
       {
+        "country": "nor",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr_pct": 0.0,
+        "position": 1.75
+      },
+      {
         "country": "nzl",
         "clicks": 0,
         "impressions": 4,
@@ -7883,18 +7911,18 @@
         "position": 3.667
       },
       {
+        "country": "cub",
+        "clicks": 0,
+        "impressions": 3,
+        "ctr_pct": 0.0,
+        "position": 4.667
+      },
+      {
         "country": "lux",
         "clicks": 0,
         "impressions": 3,
         "ctr_pct": 0.0,
         "position": 3.667
-      },
-      {
-        "country": "nor",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 2.0
       },
       {
         "country": "srb",
@@ -7909,13 +7937,6 @@
         "impressions": 2,
         "ctr_pct": 0.0,
         "position": 1.5
-      },
-      {
-        "country": "cub",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr_pct": 0.0,
-        "position": 6.0
       },
       {
         "country": "isr",
@@ -7937,6 +7958,13 @@
         "impressions": 2,
         "ctr_pct": 0.0,
         "position": 2.5
+      },
+      {
+        "country": "kaz",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 3.0
       },
       {
         "country": "lby",
@@ -8030,13 +8058,6 @@
         "position": 6.0
       },
       {
-        "country": "kaz",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 4.0
-      },
-      {
         "country": "kwt",
         "clicks": 0,
         "impressions": 1,
@@ -8103,10 +8124,10 @@
     "pages": [
       {
         "page": "https://merce-pelca.github.io/",
-        "clicks": 268,
-        "impressions": 3000,
-        "ctr_pct": 8.9333,
-        "position": 4.547
+        "clicks": 271,
+        "impressions": 3017,
+        "ctr_pct": 8.9824,
+        "position": 4.561
       },
       {
         "page": "https://merce-pelca.github.io/mooc.html",
@@ -8133,17 +8154,17 @@
     "devices": [
       {
         "device": "DESKTOP",
-        "clicks": 243,
-        "impressions": 1570,
-        "ctr_pct": 15.4777,
-        "position": 4.055
+        "clicks": 246,
+        "impressions": 1582,
+        "ctr_pct": 15.5499,
+        "position": 4.046
       },
       {
         "device": "MOBILE",
         "clicks": 25,
-        "impressions": 1399,
-        "ctr_pct": 1.787,
-        "position": 5.066
+        "impressions": 1404,
+        "ctr_pct": 1.7806,
+        "position": 5.109
       },
       {
         "device": "TABLET",
