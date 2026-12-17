@@ -1,8 +1,8 @@
 {
   "site_url": "https://merce-pelca.github.io/",
   "search_type": "web",
-  "start_date": "2025-08-09",
-  "end_date": "2026-12-08",
+  "start_date": "2025-08-15",
+  "end_date": "2026-12-14",
   "timezone": "PT",
   "dimensions": {
     "daily": [
@@ -3099,15 +3099,57 @@
         "impressions": 17,
         "ctr_pct": 17.6471,
         "position": 7.118
+      },
+      {
+        "date": "2026-12-09",
+        "clicks": 3,
+        "impressions": 13,
+        "ctr_pct": 23.0769,
+        "position": 2.769
+      },
+      {
+        "date": "2026-12-10",
+        "clicks": 1,
+        "impressions": 21,
+        "ctr_pct": 4.7619,
+        "position": 3.429
+      },
+      {
+        "date": "2026-12-11",
+        "clicks": 2,
+        "impressions": 14,
+        "ctr_pct": 14.2857,
+        "position": 2.286
+      },
+      {
+        "date": "2026-12-12",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr_pct": 0.0,
+        "position": 3.0
+      },
+      {
+        "date": "2026-12-13",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr_pct": 0.0,
+        "position": 4.75
+      },
+      {
+        "date": "2026-12-14",
+        "clicks": 2,
+        "impressions": 13,
+        "ctr_pct": 15.3846,
+        "position": 2.308
       }
     ],
     "queries": [
       {
         "query": "pelca",
-        "clicks": 164,
-        "impressions": 2263,
-        "ctr_pct": 7.247,
-        "position": 3.92
+        "clicks": 171,
+        "impressions": 2335,
+        "ctr_pct": 7.3233,
+        "position": 3.894
       },
       {
         "query": "pelc",
@@ -3169,24 +3211,24 @@
     "countries": [
       {
         "country": "fra",
-        "clicks": 204,
-        "impressions": 610,
-        "ctr_pct": 33.4426,
-        "position": 2.807
+        "clicks": 211,
+        "impressions": 626,
+        "ctr_pct": 33.7061,
+        "position": 2.802
       },
       {
         "country": "esp",
-        "clicks": 18,
-        "impressions": 204,
-        "ctr_pct": 8.8235,
-        "position": 3.652
+        "clicks": 19,
+        "impressions": 210,
+        "ctr_pct": 9.0476,
+        "position": 3.59
       },
       {
         "country": "jpn",
         "clicks": 13,
-        "impressions": 93,
-        "ctr_pct": 13.9785,
-        "position": 2.849
+        "impressions": 96,
+        "ctr_pct": 13.5417,
+        "position": 2.792
       },
       {
         "country": "gbr",
@@ -3198,16 +3240,16 @@
       {
         "country": "deu",
         "clicks": 7,
-        "impressions": 75,
-        "ctr_pct": 9.3333,
-        "position": 2.92
+        "impressions": 78,
+        "ctr_pct": 8.9744,
+        "position": 2.923
       },
       {
         "country": "can",
         "clicks": 4,
-        "impressions": 49,
-        "ctr_pct": 8.1633,
-        "position": 2.51
+        "impressions": 50,
+        "ctr_pct": 8.0,
+        "position": 2.48
       },
       {
         "country": "che",
@@ -3219,16 +3261,16 @@
       {
         "country": "usa",
         "clicks": 2,
-        "impressions": 327,
-        "ctr_pct": 0.6116,
-        "position": 4.813
+        "impressions": 335,
+        "ctr_pct": 0.597,
+        "position": 4.794
       },
       {
         "country": "mex",
         "clicks": 1,
-        "impressions": 125,
-        "ctr_pct": 0.8,
-        "position": 3.16
+        "impressions": 130,
+        "ctr_pct": 0.7692,
+        "position": 3.077
       },
       {
         "country": "bel",
@@ -3247,16 +3289,16 @@
       {
         "country": "prt",
         "clicks": 1,
-        "impressions": 29,
-        "ctr_pct": 3.4483,
-        "position": 3.0
+        "impressions": 30,
+        "ctr_pct": 3.3333,
+        "position": 3.033
       },
       {
         "country": "tur",
         "clicks": 1,
-        "impressions": 26,
-        "ctr_pct": 3.8462,
-        "position": 2.846
+        "impressions": 29,
+        "ctr_pct": 3.4483,
+        "position": 2.724
       },
       {
         "country": "nld",
@@ -3268,9 +3310,9 @@
       {
         "country": "pol",
         "clicks": 1,
-        "impressions": 20,
-        "ctr_pct": 5.0,
-        "position": 4.8
+        "impressions": 22,
+        "ctr_pct": 4.5455,
+        "position": 4.455
       },
       {
         "country": "aut",
@@ -3303,16 +3345,16 @@
       {
         "country": "bra",
         "clicks": 0,
-        "impressions": 246,
+        "impressions": 253,
         "ctr_pct": 0.0,
-        "position": 8.118
+        "position": 8.115
       },
       {
         "country": "ita",
         "clicks": 0,
-        "impressions": 94,
+        "impressions": 97,
         "ctr_pct": 0.0,
-        "position": 2.309
+        "position": 2.289
       },
       {
         "country": "moz",
@@ -3324,30 +3366,30 @@
       {
         "country": "arg",
         "clicks": 0,
-        "impressions": 68,
+        "impressions": 70,
         "ctr_pct": 0.0,
-        "position": 3.765
+        "position": 3.7
       },
       {
         "country": "chl",
         "clicks": 0,
-        "impressions": 54,
+        "impressions": 56,
         "ctr_pct": 0.0,
-        "position": 4.981
+        "position": 4.893
       },
       {
         "country": "per",
         "clicks": 0,
-        "impressions": 46,
+        "impressions": 47,
         "ctr_pct": 0.0,
-        "position": 4.348
+        "position": 4.298
       },
       {
         "country": "ind",
         "clicks": 0,
-        "impressions": 41,
+        "impressions": 42,
         "ctr_pct": 0.0,
-        "position": 7.22
+        "position": 7.167
       },
       {
         "country": "grc",
@@ -3380,16 +3422,16 @@
       {
         "country": "ven",
         "clicks": 0,
-        "impressions": 22,
+        "impressions": 24,
         "ctr_pct": 0.0,
-        "position": 4.5
+        "position": 4.292
       },
       {
         "country": "aus",
         "clicks": 0,
-        "impressions": 20,
+        "impressions": 22,
         "ctr_pct": 0.0,
-        "position": 3.4
+        "position": 3.591
       },
       {
         "country": "idn",
@@ -3441,11 +3483,39 @@
         "position": 9.385
       },
       {
+        "country": "cze",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr_pct": 0.0,
+        "position": 5.333
+      },
+      {
+        "country": "dom",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr_pct": 0.0,
+        "position": 4.917
+      },
+      {
         "country": "nga",
         "clicks": 0,
         "impressions": 12,
         "ctr_pct": 0.0,
         "position": 7.75
+      },
+      {
+        "country": "bol",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr_pct": 0.0,
+        "position": 7.909
+      },
+      {
+        "country": "gtm",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr_pct": 0.0,
+        "position": 3.455
       },
       {
         "country": "rus",
@@ -3469,32 +3539,11 @@
         "position": 2.3
       },
       {
-        "country": "cze",
-        "clicks": 0,
-        "impressions": 10,
-        "ctr_pct": 0.0,
-        "position": 5.9
-      },
-      {
         "country": "dnk",
         "clicks": 0,
         "impressions": 10,
         "ctr_pct": 0.0,
         "position": 4.8
-      },
-      {
-        "country": "dom",
-        "clicks": 0,
-        "impressions": 10,
-        "ctr_pct": 0.0,
-        "position": 5.6
-      },
-      {
-        "country": "gtm",
-        "clicks": 0,
-        "impressions": 10,
-        "ctr_pct": 0.0,
-        "position": 3.5
       },
       {
         "country": "hun",
@@ -3525,6 +3574,20 @@
         "position": 2.25
       },
       {
+        "country": "twn",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr_pct": 0.0,
+        "position": 11.625
+      },
+      {
+        "country": "vnm",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr_pct": 0.0,
+        "position": 10.5
+      },
+      {
         "country": "fin",
         "clicks": 0,
         "impressions": 7,
@@ -3544,27 +3607,6 @@
         "impressions": 7,
         "ctr_pct": 0.0,
         "position": 10.429
-      },
-      {
-        "country": "twn",
-        "clicks": 0,
-        "impressions": 7,
-        "ctr_pct": 0.0,
-        "position": 13.143
-      },
-      {
-        "country": "vnm",
-        "clicks": 0,
-        "impressions": 7,
-        "ctr_pct": 0.0,
-        "position": 11.286
-      },
-      {
-        "country": "bol",
-        "clicks": 0,
-        "impressions": 6,
-        "ctr_pct": 0.0,
-        "position": 9.0
       },
       {
         "country": "sgp",
@@ -3644,6 +3686,13 @@
         "position": 1.5
       },
       {
+        "country": "bih",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr_pct": 0.0,
+        "position": 2.75
+      },
+      {
         "country": "cod",
         "clicks": 0,
         "impressions": 4,
@@ -3693,6 +3742,13 @@
         "position": 3.5
       },
       {
+        "country": "srb",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr_pct": 0.0,
+        "position": 5.25
+      },
+      {
         "country": "svk",
         "clicks": 0,
         "impressions": 4,
@@ -3714,13 +3770,6 @@
         "position": 4.667
       },
       {
-        "country": "bih",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 2.667
-      },
-      {
         "country": "chn",
         "clicks": 0,
         "impressions": 3,
@@ -3740,13 +3789,6 @@
         "impressions": 3,
         "ctr_pct": 0.0,
         "position": 3.667
-      },
-      {
-        "country": "srb",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr_pct": 0.0,
-        "position": 6.667
       },
       {
         "country": "and",
@@ -3833,6 +3875,13 @@
         "position": 3.0
       },
       {
+        "country": "zmb",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_pct": 0.0,
+        "position": 3.0
+      },
+      {
         "country": "ago",
         "clicks": 0,
         "impressions": 1,
@@ -3866,6 +3915,13 @@
         "impressions": 1,
         "ctr_pct": 0.0,
         "position": 2.0
+      },
+      {
+        "country": "geo",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr_pct": 0.0,
+        "position": 1.0
       },
       {
         "country": "guy",
@@ -3924,13 +3980,6 @@
         "position": 2.0
       },
       {
-        "country": "zmb",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr_pct": 0.0,
-        "position": 4.0
-      },
-      {
         "country": "zzz",
         "clicks": 0,
         "impressions": 1,
@@ -3941,47 +3990,47 @@
     "pages": [
       {
         "page": "https://merce-pelca.github.io/",
-        "clicks": 271,
-        "impressions": 3017,
-        "ctr_pct": 8.9824,
-        "position": 4.561
+        "clicks": 279,
+        "impressions": 3101,
+        "ctr_pct": 8.9971,
+        "position": 4.521
       },
       {
         "page": "https://merce-pelca.github.io/mooc.html",
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 13,
         "ctr_pct": 0.0,
-        "position": 6.333
+        "position": 6.154
       },
       {
         "page": "https://merce-pelca.github.io/plugins.html",
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 13,
         "ctr_pct": 0.0,
-        "position": 6.333
+        "position": 6.154
       },
       {
         "page": "https://merce-pelca.github.io/publications.html",
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 13,
         "ctr_pct": 0.0,
-        "position": 6.333
+        "position": 6.154
       }
     ],
     "devices": [
       {
         "device": "DESKTOP",
-        "clicks": 246,
-        "impressions": 1582,
-        "ctr_pct": 15.5499,
-        "position": 4.046
+        "clicks": 253,
+        "impressions": 1618,
+        "ctr_pct": 15.6366,
+        "position": 3.992
       },
       {
         "device": "MOBILE",
-        "clicks": 25,
-        "impressions": 1404,
-        "ctr_pct": 1.7806,
-        "position": 5.109
+        "clicks": 26,
+        "impressions": 1452,
+        "ctr_pct": 1.7906,
+        "position": 5.079
       },
       {
         "device": "TABLET",

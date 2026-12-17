@@ -1,11 +1,11 @@
 captured_on,window_days,path,title,views,unique_visitors
-2026-12-11,14,/merce-fra/PELCA,Overview,81,36
-2026-12-11,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0/app,/tree/Release_PELCA_v2.0/app,9,3
-2026-12-11,14,/merce-fra/PELCA/blob/Release_PELCA_v2.0/PELCA datasets/PowerModuleAndCapacitor/PELCA_v2.0.0_PowerModuleAndCapacitor.xlsm,/blob/Release_PELCA_v2.0/PELCA datasets/PowerModuleAndCapacitor/PELCA_v2.0.0_PowerModuleAndCapacitor.xlsm,7,5
-2026-12-11,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0,/tree/Release_PELCA_v2.0,7,2
-2026-12-11,14,/merce-fra/PELCA/blob/Release_PELCA_v2.0/app/core/simulation.py,/blob/Release_PELCA_v2.0/app/core/simulation.py,5,2
-2026-12-11,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0/app/core,/tree/Release_PELCA_v2.0/app/core,5,2
-2026-12-11,14,/merce-fra/PELCA/blob/Release_PELCA_v2.0/PELCA datasets/E-Fuse/PELCA_v2.0.0_Efuse.xlsm,/blob/Release_PELCA_v2.0/PELCA datasets/E-Fuse/PELCA_v2.0.0_Efuse.xlsm,4,4
-2026-12-11,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0/PELCA datasets,/tree/Release_PELCA_v2.0/PELCA datasets,4,3
-2026-12-11,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0/Plugins,/tree/Release_PELCA_v2.0/Plugins,4,3
-2026-12-11,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0/documentations,/tree/Release_PELCA_v2.0/documentations,4,3
+2026-12-17,14,/merce-fra/PELCA,Overview,57,29
+2026-12-17,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0/PELCA datasets,/tree/Release_PELCA_v2.0/PELCA datasets,7,3
+2026-12-17,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0/documentations,/tree/Release_PELCA_v2.0/documentations,4,4
+2026-12-17,14,/merce-fra/PELCA/blob/Release_PELCA_v2.0/PELCA datasets/PowerModuleAndCapacitor/PELCA_v2.0.0_PowerModuleAndCapacitor.xlsm,/blob/Release_PELCA_v2.0/PELCA datasets/PowerModuleAndCapacitor/PELCA_v2.0.0_PowerModuleAndCapacitor.xlsm,4,3
+2026-12-17,14,/merce-fra/PELCA/blob/Release_PELCA_v2.0/documentations/PELCA_Instructions.md,/blob/Release_PELCA_v2.0/documentations/PELCA_Instructions.md,4,3
+2026-12-17,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0/PELCA datasets/PowerModuleAndCapacitor,/tree/Release_PELCA_v2.0/PELCA datasets/PowerModuleAndCapacitor,4,3
+2026-12-17,14,/merce-fra/PELCA/tree/Release_PELCA_v2.0/Plugins/PELCA_ManufacturingEvaluator,/tree/Release_PELCA_v2.0/Plugins/PELCA_ManufacturingEvaluator,4,1
+2026-12-17,14,/merce-fra/PELCA/blob/Release_PELCA_v1.4/Input example/ExampleOverview.md,/blob/Release_PELCA_v1.4/Input example/ExampleOverview.md,3,3
+2026-12-17,14,/merce-fra/PELCA/blob/Release_PELCA_v2.0/Plugins/PELCA_ManufacturingEvaluator/Inventory_IGBTManufacturingEvaluator_v1.0.0.xlsx,/blob/Release_PELCA_v2.0/Plugins/PELCA_ManufacturingEvaluator/Inventory_IGBTManufacturingEvaluator_v1.0.0.xlsx,3,2
+2026-12-17,14,/merce-fra/PELCA/commits/Release_PELCA_v2.0,/commits/Release_PELCA_v2.0,3,1
